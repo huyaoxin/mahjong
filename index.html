@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>平阳麻将听牌练习</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="table">
+        <header class="top-bar">
+          <div>
+            <p class="time">平阳麻将 · 听牌练习</p>
+            <p id="caishen-note" class="round-info"></p>
+          </div>
+          <button id="new-question" class="small-gold-button" type="button">再来一局</button>
+        </header>
+
+        <section class="player-row banker-row" aria-labelledby="caishen-title">
+          <div class="player-meta">
+            <strong id="caishen-title">翻财神</strong>
+            <span>先看财神，再自己算听牌</span>
+          </div>
+          <div id="caishen-tiles" class="tile-row"></div>
+          <div class="score">可吃牌</div>
+        </section>
+
+        <section class="player-row main-row" aria-labelledby="hand-title">
+          <div class="player-meta">
+            <strong id="hand-title">你的手牌</strong>
+            <span>16 张 · 门清</span>
+          </div>
+          <div id="hand" class="hand-grid"></div>
+          <div id="wait-count" class="score hidden-score">?</div>
+        </section>
+
+        <section id="result" class="result-strip" aria-live="polite"></section>
+      </section>
+
+      <section class="bottom-actions">
+        <button id="show-answer" class="primary-button" type="button">查看听牌</button>
+        <button id="new-question-bottom" class="secondary-button" type="button">下一题</button>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
